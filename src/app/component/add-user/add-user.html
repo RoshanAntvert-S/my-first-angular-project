@@ -1,0 +1,16 @@
+<div class="user-ul max-w-lg shadow-md m-4 p-4 rounded-lg">
+<h1 class="text-2xl text-orange-900">Add New User</h1>
+    <input 
+    class="w-full border border-gray-500 rounded px-3 py-2 mb-4"
+    type="text" placeholder="EnterName" name="name" [formControl]="name">
+    <br><br>
+    <input
+    class="w-full border border-gray-500 rounded px-3 py-2 mb-4"
+    type="text" placeholder="Enter Email" name="email" [formControl]="email">
+    <br><br>
+    <input
+    class="w-full border border-gray-500 rounded px-3 py-2 mb-4"
+    type="text" placeholder="EnterAge" name="age" [formControl]="age">
+    <br><br>
+    <button  class="bg-blue-500 p-1 rounded-xs text-white m-1 cursor-pointer" (click)="addUser()">Add User</button>
+</div>
